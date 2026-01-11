@@ -1,0 +1,138 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# ================================
+# FLUTTER & DART
+# ================================
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# ================================
+# FIREBASE SECRETS (MOST IMPORTANT!)
+# ================================
+# Android
+android/app/google-services.json
+android/app/google-services.json.enc
+
+# iOS
+ios/Runner/GoogleService-Info.plist
+ios/firebase_app_id_file.json
+
+# Web
+web/firebase-config.js
+web/.env
+
+# ================================
+# ENVIRONMENT VARIABLES
+# ================================
+.env
+.env.*
+!.env.example
+
+# ================================
+# IDE & EDITOR
+# ================================
+.vscode/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# ================================
+# OS GENERATED
+# ================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# ================================
+# FLUTTER SPECIFIC
+# ================================
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+.fvm/
+
+# ================================
+# ANDROID STUDIO
+# ================================
+/android/app/debug/
+/android/app/profile/
+/android/app/release/
+/android/key.properties
+/android/key.jks
+android/local.properties
+
+# ================================
+# IOS
+# ================================
+/ios/Podfile.lock
+/ios/Pods/
+/ios/Runner.xcworkspace/
+/ios/Runner.xcodeproj/project.xcworkspace/
+/ios/Runner.xcodeproj/xcuserdata/
+/ios/Flutter/flutter_export_environment.sh
+
+# ================================
+# WEB
+# ================================
+/web/index.html
+
+# ================================
+# WINDOWS
+# ================================
+/windows/flutter/generated_plugins.cmake
+/windows/flutter/generated_plugin_registrant.*
+
+# ================================
+# LINUX
+# ================================
+/linux/flutter/generated_plugins.cmake
+/linux/flutter/generated_plugin_registrant.*
+
+# ================================
+# MACOS
+# ================================
+/macos/Flutter/GeneratedPluginRegistrant.swift
+
+# ================================
+# TESTS
+# ================================
+/test/coverage_helper_test.dart
+
+# ================================
+# PERSONAL & TEMPORARY
+# ================================
+*.log
+*.pyc
+*.swp
+*.swo
+*~
+*.lock
+*.orig
+*.rej
+*.bak
+migrate_working_dir/
+.svn/
+.swiftpm/
+.atom/
+.buildlog/
+.history
